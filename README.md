@@ -100,5 +100,5 @@ diabetes-prediction/
 ### Prediction
 ![Prediction](Prediction.PNG)
 
-## 🧑‍💻 Author
+## Author
 **Dhananjani Dasanayaka**
